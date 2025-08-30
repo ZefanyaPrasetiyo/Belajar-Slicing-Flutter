@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
+import 'pages/login.dart';
 import 'pages/register.dart';
 
 void main() {

@@ -20,8 +20,10 @@ flutter:
   uses-material-design: true
 
   assets:
-   - assets/flutterIamge1.jpg
-   - assets/Logo.png
+    - assets/flutterIamge1.jpg
+    - assets/Logo.png
+    - assets/SIGMA.png
+    - assets/TestLogo.png
 
 flutter_native_splash:
   # This package generates native code to customize Flutter's default white native splash screen
@@ -39,8 +41,8 @@ flutter_native_splash:
   # of your splash screen to a solid color.  Use background_image to set the background of your
   # splash screen to a png image.  This is useful for gradients. The image will be stretch to the
   # size of the app. Only one parameter can be used, color and background_image cannot both be set.
-  color: "#453AC5"
-  image: "assets/Logo.png"
+  color: "#246BFD"
+  image: "assets/TestLogo.png"
 
   # Optional parameters are listed below.  To enable a parameter, uncomment the line by removing
   # the leading # character.
